@@ -1,0 +1,9 @@
+flutter_native_splash:
+  color: "#1976D2"
+  image: assets/splash/logo.png
+
+  android_12:
+    image: assets/splash/logo.png
+    color: "#1976D2"
+
+  web: false
